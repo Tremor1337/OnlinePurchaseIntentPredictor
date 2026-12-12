@@ -1,0 +1,15 @@
+# IDE and local environments
+.idea/
+.venv/
+__pycache__/
+*.pyc
+
+# Duplicate/large experimental artifacts and source documents
+New folder/
+New folder.rar
+*.zip
+*.pdf
+*.docx
+rf_smote.joblib
+svm_smote.joblib
+logreg_smote.joblib
