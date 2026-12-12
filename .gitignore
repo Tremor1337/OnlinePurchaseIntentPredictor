@@ -13,3 +13,5 @@ New folder.rar
 rf_smote.joblib
 svm_smote.joblib
 logreg_smote.joblib
+xgb_inference.joblib
+xgb_smote.joblib
